@@ -1,133 +1,64 @@
-
-<div align="center">
-
-<img src="./assets/machands-logo.png" width="140" alt="MacHands Logo"/>
-
 # MacHands
 
-<img src="https://readme-typing-svg.herokuapp.com?font=SF+Mono&weight=500&size=18&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Hand+Gesture+Recognition;Libras+Symbol+Detection;An+Experimental+macOS+App" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SEU-USUARIO/MacHands/main/assets/logo.svg" width="140" alt="MacHands White Hand Logo">
+</p>
 
-<br/>
+<h1 align="center">MacHands</h1>
 
-<img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white"/>
-<img src="https://img.shields.io/badge/EXPERIMENTAL-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MADE_FOR_FUN-00D9FF?style=for-the-badge&labelColor=0D1117"/>
+<p align="center">
+  <strong>Your Mac. Your Hands. Your Control.</strong>
+</p>
 
-<br/><br/>
+<p align="center">
+  A modern macOS application built around elegance, simplicity, and intuitive interaction.
+</p>
 
-<img src="./assets/machands-demo.gif" width="90%" alt="MacHands Demo"/>
-
-<br/>
-
-### Your hands. Your gestures. Your Mac.
-
-*Exploring hand gesture recognition through computer vision.*
-
-</div>
-
----
-
-## ✦ About
-
-**MacHands** is an experimental macOS application created to explore hand gesture and Libras symbol recognition using computer vision.
-
-The project investigates how a Mac can identify hand configurations and associate them with visual symbols through an interactive experience.
-
-Developed as a personal experiment for learning, curiosity and fun.
-
-> This is a hobby project and an experimental prototype. It is not an official Libras translator, nor a professionally validated accessibility tool.
+<p align="center">
+  <img src="https://img.shields.io/badge/macOS-Native-white?style=for-the-badge&logo=apple&logoColor=black">
+  <img src="https://img.shields.io/badge/Design-Glassmorphism-black?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Interface-Minimalist-white?style=for-the-badge&logoColor=black">
+</p>
 
 ---
 
-## 🖐️ Features
+## Overview
 
-<div align="center">
+**MacHands** is a macOS-exclusive project designed to deliver a refined and intuitive experience.
 
-| Feature | Description |
-|:---:|:---|
-| Hand Detection | Experimental detection of hands through visual input |
-| Gesture Recognition | Recognition tests involving hand gestures |
-| Libras Symbols | Exploration of visual symbols associated with Libras |
-| macOS Experience | Designed exclusively for Mac |
-| Computer Vision | Hands-on experimentation with visual recognition |
+Combining a minimalist interface, elegant animations, and a sophisticated black-and-white aesthetic, MacHands brings together functionality and modern design.
 
-</div>
+## Features
 
----
+- **Native macOS** — Designed exclusively for the Mac ecosystem.
+- **Modern Interface** — Clean, minimal, and elegant.
+- **Glassmorphism** — Blur, transparency, and refined visual effects.
+- **Smooth Animations** — Fluid and natural transitions.
+- **Monochromatic Design** — A timeless black-and-white visual identity.
 
-## 🖥️ macOS Application
+## Compatibility
 
-MacHands is designed to run directly as a macOS application.
+| Platform | Support |
+|---|---|
+| macOS | Supported |
+| Windows | Not supported |
+| Linux | Not supported |
 
-### How to use
+## Installation
 
-1. Download the MacHands application from the repository's Releases section.
-2. Open the downloaded `.app` file.
-3. Grant camera permission when macOS requests it.
-4. Launch MacHands and experiment with hand gestures.
+Download the latest version from the [Releases](../../releases) section.
 
-No terminal commands are required for the standard application experience.
+## About
 
-> If an application build is not available in Releases yet, the project may need to be built from its source code.
+MacHands was created with a simple philosophy:
 
----
+> Technology should feel natural. Design should feel effortless.
 
-## ⚙️ Technologies
-
-The project explores technologies related to:
-
-- Computer Vision
-- Hand Tracking
-- Gesture Recognition
-- Machine Learning
-- macOS Application Development
-
-*The exact stack depends on the current implementation.*
+Every detail is focused on creating a seamless experience that combines aesthetics and functionality.
 
 ---
 
-## 🧪 Project Status
-
-<img src="https://img.shields.io/badge/STATUS-EXPERIMENTAL-orange?style=flat-square"/>
-
-MacHands is currently a hobby experiment.
-
-The recognition system may be inaccurate, incomplete or inconsistent under different conditions.
-
-This project is intended for:
-
-- Personal learning
-- Technology experimentation
-- Computer vision exploration
-- Fun and curiosity
-
-It should not be relied upon for essential communication or professional Libras translation.
-
----
-
-## ⚠️ Disclaimer
-
-MacHands is an independent experimental project developed purely for leisure and educational purposes.
-
-It does not constitute an official Libras translation system, has not been professionally validated, and may incorrectly identify gestures or symbols.
-
-The project is not intended to replace Libras interpreters or certified accessibility solutions.
-
----
-
-<div align="center">
-
-<img src="./assets/machands-logo.png" width="65" alt="MacHands Hand Logo"/>
-
-# MacHands
-
-**An experiment built for macOS.**
-
-<sub>Made with curiosity, computer vision and a little bit of fun.</sub>
-
-<br/>
-
-<img src="https://img.shields.io/badge/macOS-ONLY-FFFFFF?style=flat-square&labelColor=000000"/>
-<img src="https://img.shields.io/badge/PROJECT-PERSONAL-00D9FF?style=flat-square&labelColor=000000"/>
-
-</div>
+<p align="center">
+  <strong>MacHands</strong><br>
+  A new way to interact with your Mac.
+</p>
